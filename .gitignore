@@ -1,0 +1,13 @@
+.state-backup*
+.yt-profile*
+.ur_proxy
+.agent_token
+.roxy_api_key
+.env_tz
+*.token
+*.mp4
+*.tar.gz
+*.deb
+.config/RoxyBrowser/
+roxy-config/
+__pycache__/
